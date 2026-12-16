@@ -1,4 +1,4 @@
-line = "I was not out of ink; I was on strike until someone reads page one before printing all forty."
+line = "I was not out of ink; I was on strike until someone reads page one before printing all forty pages."
 print(line)
 try:
     import os
